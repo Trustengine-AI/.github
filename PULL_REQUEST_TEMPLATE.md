@@ -21,10 +21,6 @@
 
 <!-- Concrete steps to revert, and whether you tested them. A redeploy does not undo a migration or backfill — say what actually does. -->
 
-### Risk class
-
-<!-- Low / Medium / High per docs/risk-classes.md. State the one criterion that sets it. -->
-
 ### Risk hunks
 
 <!-- Medium/High only. Numbered; each names a file, states the risk, and marks it accepted or open. Omit for Low. -->
