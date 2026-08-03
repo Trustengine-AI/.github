@@ -19,7 +19,7 @@
 
 ### Risk class
 
-<!-- Low / Medium / High per docs/pr-grading.md. State the one criterion that sets it. -->
+<!-- Low / Medium / High per docs/risk-classes.md. State the one criterion that sets it. -->
 
 ### Risk hunks
 
