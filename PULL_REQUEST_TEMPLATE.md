@@ -1,3 +1,7 @@
+<!-- Fill in per the org PR guide:
+     rubric:     https://github.com/eidp/.github/blob/main/docs/pr-grading.md
+     risk tiers: https://github.com/eidp/.github/blob/main/docs/risk-classes.md -->
+
 ## Summary
 
 <!-- One sentence, from the reader's perspective: what this changes and why. Include the ticket ID. -->
