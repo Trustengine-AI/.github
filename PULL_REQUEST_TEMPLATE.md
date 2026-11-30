@@ -1,6 +1,6 @@
 <!-- Fill in per the org PR guide:
-     rubric:     https://github.com/eidp/.github/blob/main/docs/pr-grading.md
-     risk tiers: https://github.com/eidp/.github/blob/main/docs/risk-classes.md -->
+     rubric:     https://github.com/Trustengine-AI/.github/blob/main/docs/pr-grading.md
+     risk tiers: https://github.com/Trustengine-AI/.github/blob/main/docs/risk-classes.md -->
 
 ## Summary
 
