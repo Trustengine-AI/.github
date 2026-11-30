@@ -36,7 +36,7 @@ the bundle — not the full intent. No file, endpoint, or type enumeration; that
 
 ### Intent — always, in the bundle
 
-What the change is trying to achieve and the problem it solves. Link the ticket if one exists and. Don't invent a 
+What the change is trying to achieve and the problem it solves. Link the ticket if one exists. Don't invent a 
 ticket or a doc that doesn't exist. Write in your own voice; first person and plain is good.
 
 ### Context — always, in the bundle
@@ -82,9 +82,9 @@ An agent writing a PR description fetches the template and these rules at run ti
 relying on remembered norms. The three canonical fetch commands:
 
 ```bash
-gh api repos/eidp/.github/contents/PULL_REQUEST_TEMPLATE.md -H "Accept: application/vnd.github.raw"
-gh api repos/eidp/.github/contents/docs/pr-grading.md -H "Accept: application/vnd.github.raw"
-gh api repos/eidp/.github/contents/docs/risk-classes.md -H "Accept: application/vnd.github.raw"
+gh api repos/Trustengine-AI/.github/contents/PULL_REQUEST_TEMPLATE.md -H "Accept: application/vnd.github.raw"
+gh api repos/Trustengine-AI/.github/contents/docs/pr-grading.md -H "Accept: application/vnd.github.raw"
+gh api repos/Trustengine-AI/.github/contents/docs/risk-classes.md -H "Accept: application/vnd.github.raw"
 ```
 
 All work regardless of repository visibility. If any fetch fails, the agent must stop and
